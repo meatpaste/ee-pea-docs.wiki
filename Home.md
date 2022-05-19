@@ -25,12 +25,17 @@ Output the path to WebP if the accept header exists in `$_SERVER['HTTP_ACCEPT']`
 `{exp:pea:detect src="/assets/boats.png"}`
 
 #### Parameters
-**src** - relative path to the source image
-**width** - (optional) pixel width of the output
-**quality_jpg** - (optional) JPEG output quality, 0 = lowest, 100 = highest
-**quality_webp** - (optional) WEBP output quality, 0 = lowest, 100 = highest
-**id** - (optional) id paramter for the output picture tag
-**alt** - (optional) alt parameter for the ouput picture tag
+`src` - relative path to the source image
+
+`width` - (optional) pixel width of the output
+
+`quality_jpg` - (optional) JPEG output quality, 0 = lowest, 100 = highest
+
+`quality_webp` - (optional) WEBP output quality, 0 = lowest, 100 = highest
+
+`id` - (optional) id paramter for the output picture tag
+
+`alt` - (optional) alt parameter for the ouput picture tag
 
 ### Changelog
 1.2.1 - 2020-11-21
